@@ -1,0 +1,14 @@
+logfile:
+  name: applog
+  directory: logs
+  full_directory: /Users/blauerbock/workspaces/package-logapp/logs
+  filename: app.log
+  rotate_when: midnight
+  backup_count: 7
+
+console:
+  level: INFO
+
+file:
+  level: DEBUG
+

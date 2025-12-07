@@ -1,0 +1,8 @@
+
+idgenerator.egg-info
+**/__pycache__
+
+**/idgeneratorloggerapp.egg-info
+**/build
+**/dist
+**/logs
