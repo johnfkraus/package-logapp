@@ -5,7 +5,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="idgeneratorloggerapp",
-    version="0.0.3",
+    version="0.0.4",
     description="An id generator that generated various types and lengths ids",
     package_dir={"": "app"},
     packages=find_packages(where="app"),
