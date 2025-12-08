@@ -10,3 +10,7 @@ from .src.logger import SingletonLogger
 
 from .src.config_loader import load_config
 
+from .src.singleton_logger_builder import (
+    LoggerBuilder,
+    SingletonLogger2
+)
